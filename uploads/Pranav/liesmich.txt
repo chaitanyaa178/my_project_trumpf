@@ -1,0 +1,39 @@
+Name: CloudConnectTest für PC und TRUMPF Maschinen
+Version 2023 (4.2)
+Datum: 2023-06-17
+Autor:	
+Trumpf Werkzeugmaschinen SE & Co. KG / Ralph Schwerdt
+
+Funktion: 
+Werkzeug zur Netzwerkdiagnose, Durchführung von 
+Verbindungstests zu Servern im Internet
+(verschiedene URLs). Es können auch lokale IPs + Servernamen und Ports eingegeben werden.
+Erstellen von Log-Dateien für Verbindungstests.
+
+CloudConnectTest kann auf der Maschine oder auf einem PC ausgeführt werden.
+
+URLs zum Testen für TRUMPF OSEON Server:
+
+https://oseon.my.trumpf.com
+https://m2-prod-52901.azure-devices.net 
+https://m2prod52901.blob.core.windows.net 
+https://m2-prod-52901-dps-function.azurewebsites.net
+https://m2prod52901.azure-devices-provisioning.net
+
+Schritte:
+1.)
+Entpacken Sie CloudConnectTest auf einem beliebigen Laufwerk der Maschine 
+oder des PCs / oder kopieren Sie das Verzeichnis. 
+
+2.)
+Starten Sie "CloudConnectTest.exe", wählen oder geben Sie URL / Server 
+und TCP-Port ein und warten Sie auf das Ergebnis.
+
+3.) 
+Button "Show Log File of Connection Tests" drücken und Foto oder Screenshot 
+des Ergebnisses machen.
+Kontaktieren Sie den TRUMPF Service und übermitteln Sie das Ergebnis. 
+Für TRUMPF Techniker:
+Senden Sie die erstellte Protokolldatei des Verbindungstests 
+von C:\protocols -->
+("ConnectTest_[TIMESTAMP"].log) an Trumpf.

@@ -1,0 +1,15 @@
+
+
+/secure_file_storage
+    /app
+        /static          # CSS/JS (if needed)
+        /templates      # HTML files
+        /uploads        # Encrypted files stored here
+        __init__.py     # Flask app setup
+        auth.py        # Login/signup routes
+        models.py      # Database models (User, File)
+        routes.py      # File upload/download logic
+        utils.py      # Encryption helpers
+    config.py         # Configuration (SECRET_KEY, etc.)
+    requirements.txt  # Dependencies
+    run.py            # Launch app
